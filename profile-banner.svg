@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="420" viewBox="0 0 1500 420" role="img" aria-labelledby="title desc">
+  <title id="title">Rishi Gupta — Mathematics and Computing</title>
+  <desc id="desc">A dark, minimal banner with a mathematical graph motif and the themes AI, systems, and research.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d18"/>
+      <stop offset=".55" stop-color="#101b2b"/>
+      <stop offset="1" stop-color="#17253a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#fb923c"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#9fb2ca" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1500" height="420" rx="24" fill="url(#bg)"/>
+  <rect width="1500" height="420" rx="24" fill="url(#grid)"/>
+  <path d="M0 330 C300 260 450 440 760 330 S1200 210 1500 285" fill="none" stroke="#f59e0b" stroke-opacity=".12" stroke-width="2"/>
+  <g transform="translate(1030 36)" fill="none" stroke="#8da6c4" stroke-opacity=".42" stroke-width="1.5">
+    <path d="M80 68L210 32L310 115L435 65L355 205L220 260L110 190L80 68Z"/>
+    <path d="M210 32L220 260M310 115L110 190M80 68L355 205M435 65L220 260"/>
+    <path d="M310 115L435 65L470 220L355 205"/>
+    <g fill="#f59e0b" stroke="#fbbf24" filter="url(#glow)">
+      <circle cx="80" cy="68" r="6"/><circle cx="210" cy="32" r="5"/><circle cx="310" cy="115" r="7"/>
+      <circle cx="435" cy="65" r="5"/><circle cx="355" cy="205" r="6"/><circle cx="220" cy="260" r="5"/>
+      <circle cx="110" cy="190" r="5"/><circle cx="470" cy="220" r="4"/>
+    </g>
+  </g>
+  <g transform="translate(100 92)">
+    <rect x="0" y="0" width="5" height="224" rx="2.5" fill="url(#accent)"/>
+    <text x="34" y="82" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="66" font-weight="750" letter-spacing="2">RISHI GUPTA</text>
+    <text x="38" y="132" fill="#c6d3e2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" letter-spacing="3">MATHEMATICS &amp; COMPUTING</text>
+    <rect x="38" y="160" width="68" height="4" rx="2" fill="url(#accent)"/>
+    <text x="38" y="205" fill="#fbbf24" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" letter-spacing="4">AI  ·  SYSTEMS  ·  RESEARCH</text>
+  </g>
+  <text x="1390" y="382" text-anchor="end" fill="#91a4bb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="2">BUILD · MEASURE · UNDERSTAND</text>
+</svg>
