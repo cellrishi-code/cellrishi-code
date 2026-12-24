@@ -1,86 +1,91 @@
-<!-- Profile README for @cellrishi-code -->
+<!--
+  Rishi Gupta | GitHub Profile
+  Keep this README focused on real work, curiosity, and engineering depth.
+-->
 
 <div align="center">
-  <img src="profile-banner.svg" alt="Rishi Gupta — Mathematics and Computing | AI, Systems, Research" width="100%" />
+  <img src="profile-banner.svg" alt="Rishi Gupta — Mathematics, Computing and Engineering" width="100%" />
 
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=F59E0B&center=true&vCenter=true&width=760&lines=Mathematics+%26+Computing+undergraduate;Building+AI+systems+and+developer+tools;Exploring+Rust%2C+algorithms+%26+cryptography;Learning+through+research+and+open+source" alt="Animated introduction" />
-  </a>
+  <br/>
+
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=F59E0B&center=true&vCenter=true&width=850&lines=I+like+understanding+systems+from+first+principles.;Mathematics+%E2%86%92+Algorithms+%E2%86%92+Working+Systems.;Building+with+Rust%2C+Python%2C+and+curiosity.;Exploring+AI%2C+cryptography%2C+and+systems+engineering." alt="Animated introduction" />
 
   <p>
-    <a href="https://www.linkedin.com/in/rishi-gupta-85bab0232/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
-    <a href="mailto:cellrishi@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://rishi-gupta-portfolio-nitw.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-f59e0b?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://www.researchgate.net/profile/Rishi-Gupta-49"><img src="https://img.shields.io/badge/ResearchGate-Research-00CCBB?style=flat-square&logo=researchgate&logoColor=white" alt="ResearchGate" /></a>
+    <a href="https://rishi-gupta-portfolio-nitw.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-f59e0b?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/rishi-gupta-85bab0232/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://www.researchgate.net/profile/Rishi-Gupta-49"><img src="https://img.shields.io/badge/RESEARCH-ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate" /></a>
+    <a href="mailto:cellrishi@gmail.com"><img src="https://img.shields.io/badge/CONTACT-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
+
+  <img src="https://komarev.com/ghpvc/?username=cellrishi-code&style=flat-square&color=f59e0b&label=PROFILE+VIEWS" alt="Profile views" />
 </div>
 
 ---
 
-## About
+## `01 / THE PERSON`
 
-I'm **Rishi Gupta**, a B.Tech student in **Mathematics and Computing at NIT Warangal** (Class of 2029).
+Hey, I'm **Rishi Gupta** — a Mathematics and Computing undergraduate at **NIT Warangal (2029)**.
 
-I enjoy working where mathematical ideas meet practical engineering. Most of my learning happens by building things: implementing algorithms, experimenting with models, profiling software, reading papers, and understanding the systems underneath the abstractions.
+I'm interested in the space where **mathematics becomes computation and computation becomes useful systems**. I learn by building: implementing algorithms, reading papers, profiling code, experimenting with models, and occasionally taking things apart to understand what makes them work.
 
-- 🔭 **Building:** graph tooling, language-model implementations, AI workflows, and systems software.
-- 🧠 **Interested in:** AI/ML, algorithms, scientific computing, cryptography, and distributed systems.
-- 📐 **Foundations I enjoy:** linear algebra, probability, statistics, optimization, and discrete mathematics.
-- 🦀 **Current engineering focus:** Rust, Python, C++, backend systems, and model evaluation.
-- 🤝 **Open to:** research conversations, open-source collaboration, and technically challenging projects.
+- `Currently building` — graph infrastructure, language-model implementations, and AI-powered tools.
+- `Exploring` — machine learning, cryptography, distributed systems, and systems programming.
+- `Grounded in` — linear algebra, probability, statistics, algorithms, and discrete mathematics.
+- `Enjoy` — open source, research discussions, and engineering problems with interesting trade-offs.
 
-> I care about understanding *why* a system works—not only getting it to run.
+> **My default approach:** understand the abstraction, inspect what happens underneath, then build a small version myself.
 
-## Selected work
+## `02 / SELECTED BUILDS`
 
-A few projects that represent the kinds of problems I like exploring.
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>🕸️ <a href="https://github.com/cellrishi-code/KernGraph">KernGraph</a></h3>
+        <p>A Python graph analytics library powered by a Rust engine. Exploring compact graph storage, CSR, native algorithms, query execution, and memory-mapped snapshots.</p>
+        <p><sub><b>Rust · Python · PyO3 · Graph Algorithms</b></sub></p>
+        <a href="https://kerngraph-docs-site.vercel.app/benchmarks/">Documentation & benchmarks ↗</a>
+      </td>
+      <td width="50%" valign="top">
+        <h3>🧠 <a href="https://github.com/cellrishi-code/RustTinyGPT">RustTinyGPT</a></h3>
+        <p>An educational GPT-style language model implemented from scratch in pure Rust — tensor operations, causal attention, manual backpropagation, training, inference, and serving.</p>
+        <p><sub><b>Rust · Transformers · Deep Learning · Systems</b></sub></p>
+        <a href="https://rusttinygpt.vercel.app/">Project playground ↗</a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>⚙️ <a href="https://github.com/cellrishi-code/Rustalis">Rustalis</a></h3>
+        <p>An experimental Rust-first operating-system project. Exploring the low-level foundations of a <code>no_std</code> kernel and the x86_64 boot/runtime environment.</p>
+        <p><sub><b>Rust · OS Development · x86_64</b></sub></p>
+      </td>
+      <td width="50%" valign="top">
+        <h3>🧭 <a href="https://github.com/cellrishi-code/Saarthi">Saarthi</a></h3>
+        <p>A department- and semester-wise academic resource platform designed to make course material easier for students to discover and access.</p>
+        <p><sub><b>JavaScript · Web Engineering · Education</b></sub></p>
+        <a href="https://saarthi-1o8b.onrender.com/">Open Saarthi ↗</a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>✨ <a href="https://github.com/cellrishi-code/Lumex-AI">Lumex AI</a></h3>
+        <p>Exploring AI-driven data intelligence and machine-learning workflows for extracting useful patterns from complex datasets.</p>
+        <p><sub><b>AI · Machine Learning · Data</b></sub></p>
+      </td>
+      <td width="50%" valign="top">
+        <h3>🔐 <a href="https://github.com/cellrishi-code/crypto">Cryptography explorations</a></h3>
+        <p>Learning by implementation: cryptographic primitives, security concepts, and the mathematics behind trustworthy systems.</p>
+        <p><sub><b>Cryptography · Mathematics · C++</b></sub></p>
+      </td>
+    </tr>
+  </table>
+</div>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🕸️ <a href="https://github.com/cellrishi-code/KernGraph">KernGraph</a></h3>
-      A Python graph analytics library with a Rust core. It explores compact graph storage, CSR representations, native algorithms, query execution, and memory-mapped snapshots.
-      <br/><br/>
-      <sub>Python · Rust · PyO3 · Graph Algorithms</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/cellrishi-code/RustTinyGPT">RustTinyGPT</a></h3>
-      An educational GPT-style Transformer built from scratch in pure Rust, including tensor operations, attention, manual backpropagation, training, inference, and a small serving layer.
-      <br/><br/>
-      <sub>Rust · Transformers · Deep Learning · Systems</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚙️ <a href="https://github.com/cellrishi-code/Rustalis">Rustalis</a></h3>
-      An experimental Rust-first operating-system project for x86_64. The work starts with a <code>no_std</code> kernel, boot integration, serial logging, and a QEMU workflow.
-      <br/><br/>
-      <sub>Rust · OS Development · x86_64 · QEMU</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧭 <a href="https://github.com/cellrishi-code/claude-skills-atlas">Claude Skills Atlas</a></h3>
-      A community-driven collection of reusable AI skills, prompts, workflows, agents, templates, and integrations for agent-assisted work.
-      <br/><br/>
-      <sub>AI Agents · Developer Tooling · Open Source</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📚 <a href="https://github.com/cellrishi-code/Saarthi">Saarthi</a></h3>
-      An academic resource platform that organizes learning material by department, semester, and course to make resources easier for students to discover.
-      <br/><br/>
-      <sub>JavaScript · Web Development · Education</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔬 <a href="https://github.com/cellrishi-code?tab=repositories">More experiments</a></h3>
-      Explore additional work in machine learning, numerical methods, algorithms, backend development, and computer science.
-      <br/><br/>
-      <sub>Experiments · Coursework · Open Source</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/cellrishi-code?tab=repositories"><b>Explore all repositories →</b></a>
+</p>
 
-## Technical interests & tools
+## `03 / MY ENGINEERING TOOLBOX`
 
 <div align="center">
 
@@ -88,37 +93,49 @@ A few projects that represent the kinds of problems I like exploring.
 
   <img src="https://skillicons.dev/icons?i=python,cpp,rust,js,ts,haskell" alt="Python, C++, Rust, JavaScript, TypeScript, Haskell" />
 
-  **Frameworks, platforms & workflow**
+  **Frameworks, infrastructure & tools**
 
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,fastapi,react,nodejs,postgres,git,linux,docker" alt="PyTorch, TensorFlow, FastAPI, React, Node.js, PostgreSQL, Git, Linux, Docker" />
+  <img src="https://skillicons.dev/icons?i=pytorch,fastapi,react,nodejs,postgres,mongodb,git,linux,docker" alt="PyTorch, FastAPI, React, Node.js, PostgreSQL, MongoDB, Git, Linux, Docker" />
 
 </div>
 
-| Area | Topics I work with |
-| --- | --- |
-| **AI & machine learning** | Neural networks, Transformers, model evaluation, LLM workflows |
-| **Mathematics & algorithms** | Linear algebra, probability, statistics, graph algorithms, numerical methods |
-| **Systems & backend** | Rust, C++, Linux, APIs, databases, performance and memory |
-| **Research interests** | Cryptography, AI security, scientific computing, distributed systems |
+| Domain | What I'm exploring |
+| :--- | :--- |
+| **AI & ML** | Neural networks, Transformers, LLM systems, model evaluation |
+| **Mathematics** | Linear algebra, probability, statistics, optimization, discrete mathematics |
+| **Algorithms** | Graph algorithms, data structures, computational problem solving |
+| **Systems** | Rust, C++, Linux, memory layout, performance, backend architecture |
+| **Security** | Cryptography, AI security, privacy-preserving computation |
+| **Engineering** | APIs, databases, distributed systems, developer tooling |
 
-*This is a snapshot of tools and topics I use or explore—not a claim of equal proficiency in every item.*
+<sub>Tools and topics reflect things I use or actively explore; they are not a claim of equal expertise in every area.</sub>
 
-## GitHub activity
+## `04 / RESEARCH & LEARNING`
+
+I enjoy going beyond implementation details to understand the ideas underneath them.
+
+Current areas of curiosity:
+- **Efficient graph computation** — memory layout, compact representations, and algorithmic trade-offs.
+- **Language models** — attention, optimization, training dynamics, and inference.
+- **Cryptography & privacy** — the mathematical foundations of secure computation.
+- **Mathematics for computing** — probability, linear algebra, optimization, and discrete structures.
+
+I also enjoy research-paper discussions and collaborative learning. If you're exploring a related problem, I'd be happy to exchange ideas.
+
+## `05 / THE GITHUB CORNER`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=cellrishi-code&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=f59e0b&icon_color=f59e0b" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cellrishi-code&layout=compact&hide_border=true&theme=transparent&title_color=f59e0b" alt="Most used programming languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=cellrishi-code&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=f59e0b&icon_color=f59e0b&include_all_commits=true" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cellrishi-code&layout=compact&hide_border=true&theme=transparent&title_color=f59e0b" alt="Most used languages" />
 </div>
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=cellrishi-code&bg_color=0d1117&color=c9d1d9&line=f59e0b&point=f59e0b&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
 </div>
 
-## Beyond the code
+## `06 / LET'S BUILD SOMETHING`
 
-I like reading technical papers, studying mathematical foundations, exploring how complex systems are designed, and sharing what I learn through open-source projects.
-
-If you're working on something interesting in **AI, systems, mathematics, or research**, I'd be glad to connect.
+I'm always glad to connect with people who enjoy turning difficult ideas into working systems — whether that's in **AI, mathematics, systems, security, or open source**.
 
 <div align="center">
   <a href="https://github.com/cellrishi-code">GitHub</a> ·
@@ -128,5 +145,5 @@ If you're working on something interesting in **AI, systems, mathematics, or res
   <a href="mailto:cellrishi@gmail.com">Email</a>
 
   <br/><br/>
-  <sub>Build with curiosity. Measure with care. Understand deeply.</sub>
+  <i>Stay curious. Build carefully. Understand deeply.</i>
 </div>
