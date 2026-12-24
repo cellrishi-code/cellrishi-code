@@ -125,13 +125,35 @@ I also enjoy research-paper discussions and collaborative learning. If you're ex
 ## `05 / THE GITHUB CORNER`
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=cellrishi-code&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=f59e0b&icon_color=f59e0b&include_all_commits=true" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cellrishi-code&layout=compact&hide_border=true&theme=transparent&title_color=f59e0b" alt="Most used languages" />
+
+  <a href="https://github.com/cellrishi-code?tab=repositories">
+    <img src="https://img.shields.io/badge/REPOSITORIES-Explore-f59e0b?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
+  </a>
+  <a href="https://github.com/cellrishi-code?tab=stars">
+    <img src="https://img.shields.io/badge/OPEN_SOURCE-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Open source" />
+  </a>
+  <a href="https://github.com/cellrishi-code?tab=activity">
+    <img src="https://img.shields.io/badge/ACTIVITY-View%20contributions-238636?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub activity" />
+  </a>
+
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cellrishi-code&bg_color=0d1117&color=c9d1d9&line=f59e0b&point=f59e0b&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
+  <h3>Selected repositories</h3>
+  <a href="https://github.com/cellrishi-code/KernGraph">
+    <img src="https://img.shields.io/github/stars/cellrishi-code/KernGraph?style=for-the-badge&logo=github&label=KernGraph&color=f59e0b" alt="KernGraph stars" />
+  </a>
+  <a href="https://github.com/cellrishi-code/RustTinyGPT">
+    <img src="https://img.shields.io/github/stars/cellrishi-code/RustTinyGPT?style=for-the-badge&logo=github&label=RustTinyGPT&color=f59e0b" alt="RustTinyGPT stars" />
+  </a>
+  <a href="https://github.com/cellrishi-code/Rustalis">
+    <img src="https://img.shields.io/github/stars/cellrishi-code/Rustalis?style=for-the-badge&logo=github&label=Rustalis&color=f59e0b" alt="Rustalis stars" />
+  </a>
 </div>
+
+<p align="center">
+  <sub>For the live contribution calendar, pinned projects, and complete activity history, open the native <a href="https://github.com/cellrishi-code">GitHub profile</a>.</sub>
+</p>
 
 ## `06 / LET'S BUILD SOMETHING`
 
